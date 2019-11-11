@@ -1,3 +1,0 @@
-React
-Less
-Webpack
